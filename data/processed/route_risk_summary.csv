@@ -1,0 +1,4 @@
+route_id,weather_risk_score,weather_risk_level
+R001,1,Low
+R002,2,Moderate
+R003,2,Moderate

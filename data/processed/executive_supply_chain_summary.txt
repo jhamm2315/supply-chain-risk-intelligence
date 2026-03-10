@@ -1,0 +1,20 @@
+Supply Chain Executive Decision Summary
+
+Total active shipments analyzed: 75
+Critical-risk shipments: 2
+High-risk shipments: 16
+Average shipment delay (minutes): 173.8
+
+Highest-risk route: R003
+Average route risk score: 42.9
+Route risk band: Moderate
+
+Highest SLA-risk route: R001
+Average SLA breach probability: 58.3%
+SLA breach risk band: High
+
+Highest-emission mode: road
+Total estimated CO2 (kg): 115672.61
+
+Director-level interpretation:
+The network is currently most exposed on route R003, while route R001 shows the greatest modeled service-level breach pressure. Operational focus should prioritize ETA stabilization, targeted reroute analysis, and emissions reduction opportunities in the highest-intensity transport mode.

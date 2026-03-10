@@ -1,0 +1,7 @@
+source,dataset,rows,path,status
+openrouteservice,R001,1,/Users/6ixbio/Downloads/supply-chain-risk-intelligence/data/raw/route_R001.json,LOADED
+simulated_corridor,R002,1,N/A,SIMULATED
+simulated_corridor,R003,1,N/A,SIMULATED
+derived,route_summary,2,/Users/6ixbio/Downloads/supply-chain-risk-intelligence/data/raw/route_summary.csv,LOADED
+open-meteo,weather_route_points,432,/Users/6ixbio/Downloads/supply-chain-risk-intelligence/data/raw/weather_route_points.csv,LOADED
+ACLED,acled_events,0,/Users/6ixbio/Downloads/supply-chain-risk-intelligence/data/raw/acled_events.csv,SKIPPED_OR_EMPTY

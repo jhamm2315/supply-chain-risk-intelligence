@@ -1,0 +1,5 @@
+source,dataset,rows,path,status
+openrouteservice,R001,1,/Users/6ixbio/Downloads/supply-chain-risk-intelligence/data/raw/route_R001.json,LOADED
+simulated_corridor,R002,1,N/A,SIMULATED
+simulated_corridor,R003,1,N/A,SIMULATED
+ACLED,acled_events,0,/Users/6ixbio/Downloads/supply-chain-risk-intelligence/data/raw/acled_events.csv,SKIPPED_OR_EMPTY

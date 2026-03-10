@@ -1,0 +1,3 @@
+route_id,origin_name,destination_name,mode,distance_m,duration_s
+R002,Port of Rotterdam,Frankfurt Hub,rail,,
+R003,Port of Singapore,Dubai Logistics City,ocean,,

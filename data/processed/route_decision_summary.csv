@@ -1,0 +1,4 @@
+route_id,shipment_count,avg_risk_score,max_risk_score,avg_delay_minutes,avg_adjusted_eta_hours,avg_sla_breach_probability,route_risk_band,route_sla_breach_risk
+R001,25,26.4,63,163.76,2.7292,0.58348,Moderate,High
+R002,25,42.8,76,178.08,2.9684,0.5047200000000001,Moderate,High
+R003,25,42.92,84,179.56,2.9924,0.36460000000000004,Moderate,Moderate
